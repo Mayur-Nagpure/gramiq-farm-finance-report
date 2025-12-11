@@ -13,7 +13,7 @@ This project is a backend application that accepts **farm finance data** through
 
 ---
 
-## 🚀 Tech Stack
+##  Tech Stack
 
 | Component | Technology |
 |----------|------------|
@@ -32,9 +32,8 @@ Follow these steps to run the project locally:
 
 ### **1️ Clone the Repository**
 
-```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/Mayur-Nagpure/gramiq-farm-finance-report.git
+cd gramiq-farm-finance-report
 
 ### **2 Install Dependencies**
 
